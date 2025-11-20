@@ -8,9 +8,7 @@ Este projeto compõe a Global Solution e aborda "O Futuro do Trabalho" com ênfa
 O escopo também se conecta diretamente aos ODS 4 (Educação de Qualidade), 8 (Trabalho Decente e Crescimento Econômico), 9 (Indústria, Inovação e Infraestrutura) e 10 (Redução das Desigualdades) ao incentivar requalificação acessível, inclusão produtiva e inovação responsável.
 
 ## Integrantes do Grupo
-- Nome 1 - RM
-- Nome 2 - RM
-- Nome 3 - RM
+- Eric Yuji Ito - RM554869
 
 ## Stack Tecnológica
 - Java 21
